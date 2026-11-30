@@ -1,25 +1,27 @@
 {
-  "lastUpdate": "Nov 27, 2026",
-  "gradesLastUpdate": "Nov 27, 2026",
-  "totalActual": 325.2815,
+  "lastUpdate": "Nov 29, 2026",
+  "gradesLastUpdate": "Nov 29, 2026",
+  "totalActual": 397.5107,
   "totalTarget": 730,
-  "station": 325.2815,
+  "station": 397.5107,
   "inedible": 0,
-  "rawStock": 0.84,
+  "rawStock": 0.82,
   "daily": {
     "labels": [
       "23/11",
       "24/11",
       "25/11",
       "26/11",
-      "27/11"
+      "27/11",
+      "29/11"
     ],
     "values": [
       36.0171,
       67.2543,
       72.1365,
       84.3673,
-      65.5063
+      65.5063,
+      72.2292
     ]
   },
   "sectors": {
@@ -30,8 +32,8 @@
     ],
     "actual": [
       75.4375,
-      184.3377,
-      65.5063
+      204.2067,
+      117.8665
     ],
     "target": [
       0,
@@ -64,7 +66,7 @@
       }
     },
     "os20": {
-      "actual": 184.3377,
+      "actual": 204.2067,
       "target": 0,
       "inedible": 0,
       "daily": {
@@ -72,26 +74,30 @@
           "23/11",
           "24/11",
           "25/11",
-          "26/11"
+          "26/11",
+          "29/11"
         ],
         "values": [
           36.0171,
           67.2543,
           56.3382,
-          24.7281
+          24.7281,
+          19.869
         ]
       }
     },
     "os21": {
-      "actual": 65.5063,
+      "actual": 117.8665,
       "target": 0,
       "inedible": 0,
       "daily": {
         "labels": [
-          "27/11"
+          "27/11",
+          "29/11"
         ],
         "values": [
-          65.5063
+          65.5063,
+          52.3602
         ]
       }
     }
@@ -99,43 +105,43 @@
   "grades": [
     {
       "name": "Grade 1",
-      "qty": 119.2069
+      "qty": 148.1906
     },
     {
       "name": "Grade 2",
-      "qty": 36.8146
+      "qty": 45.7005
     },
     {
       "name": "Grade 3",
-      "qty": 38.4269
+      "qty": 46.6658
     },
     {
       "name": "Grade 4",
-      "qty": 46.314
+      "qty": 58.5678
     },
     {
       "name": "Grade 4 (Dust Remains)",
-      "qty": 40.9356
+      "qty": 44.4615
     },
     {
       "name": "Golden Crown",
-      "qty": 27.4135
+      "qty": 32.7099
     },
     {
       "name": "Dry",
-      "qty": 0.9674
+      "qty": 1.0404
     },
     {
       "name": "Rutab",
-      "qty": 8.0791
+      "qty": 12.5139
     },
     {
       "name": "Under Processing",
-      "qty": 5.0784
+      "qty": 5.4189
     },
     {
       "name": "Waste",
-      "qty": 1.1987
+      "qty": 1.416
     }
   ],
   "finalGrades": {
@@ -153,41 +159,41 @@
         "Waste": 0.2304
       },
       "os20": {
-        "Grade 1": 65.9025,
-        "Grade 2": 19.4018,
-        "Grade 3": 23.2055,
-        "Grade 4": 25.8645,
-        "Grade 4 (Dust Remains)": 23.935,
-        "Golden Crown": 14.7331,
+        "Grade 1": 71.7663,
+        "Grade 2": 22.1455,
+        "Grade 3": 25.8522,
+        "Grade 4": 30.3678,
+        "Grade 4 (Dust Remains)": 24.4645,
+        "Golden Crown": 14.9952,
         "Dry": 0.7468,
-        "Rutab": 6.7147,
-        "Under Processing": 2.684,
-        "Waste": 0.6418
+        "Rutab": 9.6569,
+        "Under Processing": 2.8638,
+        "Waste": 0.7066
       },
       "os21": {
-        "Grade 1": 23.1506,
-        "Grade 2": 7.6926,
-        "Grade 3": 8.2052,
-        "Grade 4": 10.6147,
-        "Grade 4 (Dust Remains)": 3.5286,
-        "Golden Crown": 9.2873,
-        "Dry": 0.034,
-        "Rutab": 1.2256,
-        "Under Processing": 1.284,
-        "Waste": 0.3265
+        "Grade 1": 46.2705,
+        "Grade 2": 13.8348,
+        "Grade 3": 13.7974,
+        "Grade 4": 18.3652,
+        "Grade 4 (Dust Remains)": 6.525,
+        "Golden Crown": 14.3216,
+        "Dry": 0.107,
+        "Rutab": 2.7182,
+        "Under Processing": 1.4447,
+        "Waste": 0.479
       }
     },
     "totals": {
-      "Grade 1": 119.2069,
-      "Grade 2": 36.8146,
-      "Grade 3": 38.4269,
-      "Grade 4": 46.314,
-      "Grade 4 (Dust Remains)": 40.9356,
-      "Golden Crown": 27.4135,
-      "Dry": 0.9674,
-      "Rutab": 8.0791,
-      "Under Processing": 5.0784,
-      "Waste": 1.1987
+      "Grade 1": 148.1906,
+      "Grade 2": 45.7005,
+      "Grade 3": 46.6658,
+      "Grade 4": 58.5678,
+      "Grade 4 (Dust Remains)": 44.4615,
+      "Golden Crown": 32.7099,
+      "Dry": 1.0404,
+      "Rutab": 12.5139,
+      "Under Processing": 5.4189,
+      "Waste": 1.416
     },
     "order": [
       "Grade 1",
@@ -247,6 +253,15 @@
       "inedible": 0,
       "bySector": {
         "os21": 65.5063
+      },
+      "inedibleBySector": {}
+    },
+    "2026-11-29": {
+      "medjool": 72.2292,
+      "inedible": 0,
+      "bySector": {
+        "os20": 19.869,
+        "os21": 52.3602
       },
       "inedibleBySector": {}
     }
