@@ -1,11 +1,11 @@
 {
-  "lastUpdate": "Dec 5, 2026",
-  "gradesLastUpdate": "Dec 5, 2026",
-  "totalActual": 721.9671,
+  "lastUpdate": "Dec 6, 2026",
+  "gradesLastUpdate": "Dec 6, 2026",
+  "totalActual": 746.6828,
   "totalTarget": 730,
-  "station": 721.9671,
+  "station": 746.6828,
   "inedible": 0,
-  "rawStock": 1.49,
+  "rawStock": 1.47,
   "daily": {
     "labels": [
       "23/11",
@@ -19,7 +19,8 @@
       "2/12",
       "3/12",
       "4/12",
-      "5/12"
+      "5/12",
+      "6/12"
     ],
     "values": [
       36.0171,
@@ -33,7 +34,8 @@
       40.78,
       58.1911,
       66.4365,
-      52.6683
+      52.6683,
+      24.7157
     ]
   },
   "sectors": {
@@ -42,16 +44,22 @@
       "os15",
       "os19",
       "os20",
-      "os21"
+      "os21",
+      "os36",
+      "os40"
     ],
     "actual": [
       70.4142,
       75.4375,
       7.3537,
       363.4945,
-      205.2672
+      226.4198,
+      2.6728,
+      0.8903
     ],
     "target": [
+      0,
+      0,
       0,
       0,
       0,
@@ -141,7 +149,7 @@
       }
     },
     "os21": {
-      "actual": 205.2672,
+      "actual": 226.4198,
       "target": 0,
       "inedible": 0,
       "daily": {
@@ -149,13 +157,41 @@
           "27/11",
           "29/11",
           "2/12",
-          "3/12"
+          "3/12",
+          "6/12"
         ],
         "values": [
           65.5063,
           52.3602,
           35.866,
-          51.5347
+          51.5347,
+          21.1526
+        ]
+      }
+    },
+    "os36": {
+      "actual": 2.6728,
+      "target": 0,
+      "inedible": 0,
+      "daily": {
+        "labels": [
+          "6/12"
+        ],
+        "values": [
+          2.6728
+        ]
+      }
+    },
+    "os40": {
+      "actual": 0.8903,
+      "target": 0,
+      "inedible": 0,
+      "daily": {
+        "labels": [
+          "6/12"
+        ],
+        "values": [
+          0.8903
         ]
       }
     }
@@ -163,27 +199,27 @@
   "grades": [
     {
       "name": "Grade 1",
-      "qty": 244.5148
+      "qty": 250.1238
     },
     {
       "name": "Grade 2",
-      "qty": 84.9542
+      "qty": 88.373
     },
     {
       "name": "Grade 3",
-      "qty": 83.3055
+      "qty": 86.0999
     },
     {
       "name": "Grade 4",
-      "qty": 117.8966
+      "qty": 123.1052
     },
     {
       "name": "Grade 4 (Dust Remains)",
-      "qty": 80.8465
+      "qty": 82.1719
     },
     {
       "name": "Golden Crown",
-      "qty": 63.143
+      "qty": 66.3618
     },
     {
       "name": "Dry",
@@ -191,7 +227,7 @@
     },
     {
       "name": "Rutab",
-      "qty": 33.6979
+      "qty": 36.5878
     },
     {
       "name": "Under Processing",
@@ -199,7 +235,7 @@
     },
     {
       "name": "Waste",
-      "qty": 2.1604
+      "qty": 2.4223
     }
   ],
   "finalGrades": {
@@ -253,29 +289,53 @@
         "Waste": 0.9355
       },
       "os21": {
-        "Grade 1": 80.412,
-        "Grade 2": 24.9181,
-        "Grade 3": 21.4428,
-        "Grade 4": 27.0812,
-        "Grade 4 (Dust Remains)": 11.3509,
-        "Golden Crown": 34.2393,
+        "Grade 1": 84.8313,
+        "Grade 2": 28.0523,
+        "Grade 3": 23.9126,
+        "Grade 4": 31.7118,
+        "Grade 4 (Dust Remains)": 12.4091,
+        "Golden Crown": 37.4581,
         "Dry": 0.107,
-        "Rutab": 2.7182,
+        "Rutab": 4.7863,
         "Under Processing": 1.8679,
-        "Waste": 0.7933
+        "Waste": 0.9672
+      },
+      "os36": {
+        "Grade 1": 1.1897,
+        "Grade 2": 0.2846,
+        "Grade 3": 0.0981,
+        "Grade 4": 0.098,
+        "Grade 4 (Dust Remains)": 0.1206,
+        "Golden Crown": 0,
+        "Dry": 0,
+        "Rutab": 0.8218,
+        "Under Processing": 0,
+        "Waste": 0.0541
+      },
+      "os40": {
+        "Grade 1": 0,
+        "Grade 2": 0,
+        "Grade 3": 0.2265,
+        "Grade 4": 0.48,
+        "Grade 4 (Dust Remains)": 0.1466,
+        "Golden Crown": 0,
+        "Dry": 0,
+        "Rutab": 0,
+        "Under Processing": 0,
+        "Waste": 0.0339
       }
     },
     "totals": {
-      "Grade 1": 244.5148,
-      "Grade 2": 84.9542,
-      "Grade 3": 83.3055,
-      "Grade 4": 117.8966,
-      "Grade 4 (Dust Remains)": 80.8465,
-      "Golden Crown": 63.143,
+      "Grade 1": 250.1238,
+      "Grade 2": 88.373,
+      "Grade 3": 86.0999,
+      "Grade 4": 123.1052,
+      "Grade 4 (Dust Remains)": 82.1719,
+      "Golden Crown": 66.3618,
       "Dry": 1.0404,
-      "Rutab": 33.6979,
+      "Rutab": 36.5878,
       "Under Processing": 8.9226,
-      "Waste": 2.1604
+      "Waste": 2.4223
     },
     "order": [
       "Grade 1",
@@ -294,7 +354,9 @@
       "os15",
       "os19",
       "os20",
-      "os21"
+      "os21",
+      "os36",
+      "os40"
     ]
   },
   "dateIndex": {
@@ -397,6 +459,16 @@
       "inedible": 0,
       "bySector": {
         "os20": 52.6683
+      },
+      "inedibleBySector": {}
+    },
+    "2026-12-06": {
+      "medjool": 24.7157,
+      "inedible": 0,
+      "bySector": {
+        "os21": 21.1526,
+        "os40": 0.8903,
+        "os36": 2.6728
       },
       "inedibleBySector": {}
     }
@@ -555,8 +627,8 @@
       "city": "البدرشين"
     },
     "os40": {
-      "name": "",
-      "city": ""
+      "name": "احمد موسى",
+      "city": "بني سويف"
     }
   }
 }
